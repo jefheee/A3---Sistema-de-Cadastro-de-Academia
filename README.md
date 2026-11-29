@@ -1,6 +1,6 @@
 # Sistema de Cadastro de Academia — A3 (UNISUL)
 
-Projeto prático desenvolvido para a Unidade Curricular de **Garantia e Qualidade de Software (GQS)** da UNISUL, sob orientação do **Prof. Jorge Werner**.
+Projeto prático desenvolvido para a Unidade Curricular de **Garantia e Qualidade de Software (GQS)** da UNISUL, sob orientação dos professores **Jorge Werner** e **Armando Cardoso Ribas**.
 
 O objetivo do projeto é aplicar os conceitos de Garantia da Qualidade de Software na prática, implementando regras de negócio em TypeScript, testes unitários com Jest cobrindo cenários válidos, inválidos e de fronteira com cobertura global superior a 75%, análise estática automatizada (ESLint + `tsc --noEmit`) e Quality Gate via Integração Contínua (CI no GitHub Actions).
 
